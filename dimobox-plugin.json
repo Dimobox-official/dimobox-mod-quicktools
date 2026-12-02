@@ -1,0 +1,9 @@
+{
+  "name": "QuickTools",
+  "version": "1.0.0",
+  "description": "Команды /time, /sys, /clip, /note: время, инфо о системе, буфер обмена, заметки",
+  "author": "Dimobox",
+  "source": "https://github.com/Dimobox-official/dimobox-mod-quicktools",
+  "license": "MIT",
+  "entrypoint": "src/QuickTools.psm1"
+}
